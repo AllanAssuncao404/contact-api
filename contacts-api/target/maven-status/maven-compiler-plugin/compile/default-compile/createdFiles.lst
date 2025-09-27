@@ -1,0 +1,5 @@
+br\ifsp\contacts\controller\AddressController$AddressRequest.class
+br\ifsp\contacts\exception\GlobalExceptionHandler.class
+br\ifsp\contacts\controller\AddressController.class
+br\ifsp\contacts\model\Address.class
+br\ifsp\contacts\repository\AddressRepository.class
